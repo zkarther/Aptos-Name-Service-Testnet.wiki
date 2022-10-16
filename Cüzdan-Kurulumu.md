@@ -1,0 +1,1 @@
+Merhaba arkadaşlar, bu flood da Aptos ekosisteminin resmi Name Service'nin testnetini gerçekleştireceğiz. Petra Wallet kullanıyoruz. Eğer kurulu değilse [BURADAN](https://chrome.google.com/webstore/detail/petra-aptos-wallet/ejjladinnckdgjemekebdpeokbikhfci) kurabilirsiniz.
